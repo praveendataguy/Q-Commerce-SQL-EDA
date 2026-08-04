@@ -65,7 +65,7 @@ SELECT outOfStock, COUNT(sku_id)
 FROM zepto
 GROUP BY outOfStock;
 
--- product names present multiple times
+-- product names present multiple times.
 SELECT name, COUNT(sku_id) AS "Number of SKUs"
 FROM zepto
 GROUP BY name
